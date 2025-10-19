@@ -6,4 +6,4 @@ all:
 	clang++ server.cpp -o server ${INCLUDE_FILE} ${LINK_LIB} ${FRAMEWORK}
 
 clean:
-	rm server client
+	rm server
